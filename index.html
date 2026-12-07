@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GameKiri - Komunitas Esports dan Pendaftaran Turnamen Gaming" />
+  <title>
+    GameKiri | Komunitas Esports &amp; Turnamen Gaming
+  </title>
+  <link rel="icon" href="assets/img/logo.png" type="image/svg+xml" />
+  <!-- Bootstrap 5 (lokal, tersimpan di folder vendor agar bisa dibuka offline) -->
+  <link rel="stylesheet" href="vendor/bootstrap.min.css" />
+  <!-- Custom CSS eksternal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ===================== HEADER + NAVBAR ===================== -->
+  <header class="gz-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark gz-navbar" aria-label="Navigasi utama">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#beranda">
+          <img src="assets/img/logo.png" alt="Logo GameKiri" width="60" height="60" />
+          <span class="gz-brand">Game<span class="yellow">K</span><span class="red">iri</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama"
+          aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item">
+              <a class="nav-link" href="#beranda">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#katalog">Katalog Turnamen</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#komunitas">Komunitas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#jadwal">Alur Daftar</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-gz-yellow btn-sm px-3" href="#daftar">Daftar Sekarang</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="beranda" class="gz-hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <span class="gz-pill">Season 2026 • Pendaftaran Dibuka</span>
+            <h1 class="gz-title mt-3">
+              Bangun Tim.<br />Rebut
+              <span class="text-yellow">Juara</span>.
+            </h1>
+            <p class="lead gz-lead">
+              GameKiri adalah rumah komunitas esports
+              untuk pemain, tim, dan penonton. Pilih
+              turnamen favoritmu, daftarkan timmu, dan
+              buktikan skill di arena kompetitif.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="#katalog" class="btn btn-gz-red btn-lg">Lihat Katalog</a>
+              <button type="button" class="btn btn-gz-outline btn-lg" data-bs-toggle="modal"
+                data-bs-target="#modalAturan">
+                Aturan Umum
+              </button>
+            </div>
+            <div class="row g-3 mt-4 gz-stats text-center">
+              <div class="col-4">
+                <strong>6</strong><span>Turnamen</span>
+              </div>
+              <div class="col-4">
+                <strong>1.200+</strong><span>Member</span>
+              </div>
+              <div class="col-4">
+                <strong>Rp 75 Jt</strong><span>Total Hadiah</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <a href="#daftar">
+              <img src="assets/img/hero.jpeg" class="img-fluid gz-hero-img" alt="Gambar daftar " />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alert Bootstrap: info pendaftaran -->
+    <section class="py-3 bg-gz-dark" aria-label="Pengumuman">
+      <div class="container">
+        <div class="alert alert-warning gz-alert alert-dismissible fade show mb-0" role="alert">
+          <strong>Early Bird!</strong> Daftar sebelum
+          <strong>30 November 2026</strong> dan dapatkan
+          potongan biaya pendaftaran 20%.
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KATALOG TURNAMEN ===================== -->
+    <section id="katalog" class="gz-section">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="gz-heading">Katalog Turnamen</h2>
+          <p class="text-muted-gz">
+            Pilih game dan format kompetisi yang cocok
+            untuk timmu.
+          </p>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Filter kategori">
+          <button type="button" class="btn btn-gz-filter active" data-filter="semua">
+            Semua
+          </button>
+          <button type="button" class="btn btn-gz-filter" data-filter="mobile">
+            Mobile
+          </button>
+          <button type="button" class="btn btn-gz-filter" data-filter="pc">
+            PC
+          </button>
+          <button type="button" class="btn btn-gz-filter" data-filter="console">
+            Console
+          </button>
+        </div>
+
+        <div class="row g-4" id="daftarKatalog">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="mobile">
+            <article class="card gz-card h-100">
+              <img src="assets/img/MLBB — Kartu turnamen.svg" class="card-img-top"
+                alt="Ilustrasi turnamen Mobile Legends" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-red mb-2 align-self-start">Mobile • 5v5 MOBA</span>
+                <h3 class="card-title h5">
+                  GameKiri Cup: Mobile Legends
+                </h3>
+                <p class="card-text">
+                  Turnamen tim 5v5 sistem gugur dengan
+                  babak final offline.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 20.000.000</strong>
+                  </li>
+                  <li>Slot: 32 tim</li>
+                  <li>Mulai: 12 Desember 2026</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri Cup: Mobile Legends"
+                  data-gambar="assets/img/MLBB — Kartu turnamen.svg" data-game="Mobile Legends: Bang Bang"
+                  data-format="5v5, Single Elimination (BO3, final BO5)" data-hadiah="Rp 20.000.000"
+                  data-biaya="Rp 250.000 / tim" data-jadwal="12 – 20 Desember 2026"
+                  data-deskripsi="Kompetisi terbuka untuk semua mahasiswa dan umum. Wajib membawa 5 pemain inti dan maksimal 1 cadangan.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="pc">
+            <article class="card gz-card h-100">
+              <img src="assets/img/Valorant — Kartu turnamen.svg" class="card-img-top"
+                alt="Ilustrasi turnamen Valorant" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-blue mb-2 align-self-start">PC • 5v5 Tactical FPS</span>
+                <h3 class="card-title h5">
+                  GameKiri Arena: Valorant
+                </h3>
+                <p class="card-text">
+                  Adu strategi dan aim di turnamen taktis
+                  dengan format double elimination.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 15.000.000</strong>
+                  </li>
+                  <li>Slot: 16 tim</li>
+                  <li>Mulai: 19 Desember 2026</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri Arena: Valorant"
+                  data-gambar="assets/img/Valorant — Kartu turnamen.svg" data-game="Valorant"
+                  data-format="5v5, Double Elimination (BO1, final BO3)" data-hadiah="Rp 15.000.000"
+                  data-biaya="Rp 300.000 / tim" data-jadwal="19 – 21 Desember 2026"
+                  data-deskripsi="Pertandingan dimainkan secara online dengan server Asia Tenggara. Peserta wajib menggunakan akun milik sendiri.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="mobile">
+            <article class="card gz-card h-100">
+              <img src="assets/img/Free Fire — Kartu turnamen.svg" class="card-img-top"
+                alt="Ilustrasi turnamen Free Fire" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-yellow mb-2 align-self-start">Mobile • Squad Battle Royale</span>
+                <h3 class="card-title h5">
+                  GameKiri Rush: Free Fire
+                </h3>
+                <p class="card-text">
+                  Battle royale sistem poin, 12 squad
+                  bertarung dalam beberapa ronde.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 10.000.000</strong>
+                  </li>
+                  <li>Slot: 48 squad</li>
+                  <li>Mulai: 5 Januari 2027</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri Rush: Free Fire"
+                  data-gambar="assets/img/Free Fire — Kartu turnamen.svg" data-game="Free Fire"
+                  data-format="Squad 4 pemain, sistem poin (kill + placement)" data-hadiah="Rp 10.000.000"
+                  data-biaya="Rp 150.000 / squad" data-jadwal="5 – 10 Januari 2027"
+                  data-deskripsi="Kualifikasi online dilanjutkan grand final. Pemenang tiap ronde mendapat bonus poin.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="mobile">
+            <article class="card gz-card h-100">
+              <img src="assets/img/PUBG Mobile — Kartu turnamen.svg" class="card-img-top"
+                alt="Ilustrasi turnamen PUBG Mobile" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-red mb-2 align-self-start">Mobile • Squad Battle Royale</span>
+                <h3 class="card-title h5">
+                  GameKiri Clash: PUBG Mobile
+                </h3>
+                <p class="card-text">
+                  Kompetisi squad 4 pemain dengan tiga map
+                  berbeda di setiap pertandingan.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 12.000.000</strong>
+                  </li>
+                  <li>Slot: 25 squad</li>
+                  <li>Mulai: 16 Januari 2027</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri Clash: PUBG Mobile"
+                  data-gambar="assets/img/PUBG Mobile — Kartu turnamen.svg" data-game="PUBG Mobile"
+                  data-format="Squad 4 pemain, 3 map (Erangel, Miramar, Sanhok)" data-hadiah="Rp 12.000.000"
+                  data-biaya="Rp 200.000 / squad" data-jadwal="16 – 17 Januari 2027"
+                  data-deskripsi="Peserta wajib bergabung ke server Discord GameKiri sebelum hari pertandingan untuk koordinasi room.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="console">
+            <article class="card gz-card h-100">
+              <img src="assets/img/FC27 — Kartu turnamen.svg" class="card-img-top"
+                alt="Ilustrasi turnamen EA Sports FC" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-blue mb-2 align-self-start">Console • 1v1 Sepak Bola</span>
+                <h3 class="card-title h5">
+                  GameKiri League: EA FC
+                </h3>
+                <p class="card-text">
+                  Liga sepak bola virtual 1v1 dengan
+                  sistem grup lalu knockout.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 8.000.000</strong>
+                  </li>
+                  <li>Slot: 64 pemain</li>
+                  <li>Mulai: 23 Januari 2027</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri League: EA FC"
+                  data-gambar="assets/img/FC27 — Kartu turnamen.svg" data-game="EA Sports FC"
+                  data-format="1v1, fase grup + knockout (2 x 6 menit)" data-hadiah="Rp 8.000.000"
+                  data-biaya="Rp 100.000 / pemain" data-jadwal="23 – 24 Januari 2027"
+                  data-deskripsi="Pertandingan offline di GameKiri Arena. Console dan stik disediakan panitia.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-12 col-md-6 col-lg-4 item-katalog" data-kategori="pc">
+            <article class="card gz-card h-100">
+              <img src="assets/img/Dota 2 — Kartu turnamen.svg" class="card-img-top" alt="Ilustrasi turnamen Dota 2" />
+              <div class="card-body d-flex flex-column">
+                <span class="badge gz-badge-yellow mb-2 align-self-start">PC • 5v5 MOBA</span>
+                <h3 class="card-title h5">
+                  GameKiri Open: Dota 2
+                </h3>
+                <p class="card-text">
+                  Turnamen terbuka untuk tim PC dengan
+                  format Swiss dan playoff.
+                </p>
+                <ul class="gz-meta list-unstyled mt-auto">
+                  <li>
+                    Hadiah: <strong>Rp 10.000.000</strong>
+                  </li>
+                  <li>Slot: 16 tim</li>
+                  <li>Mulai: 30 Januari 2027</li>
+                </ul>
+                <button type="button" class="btn btn-gz-blue w-100 btn-detail" data-bs-toggle="modal"
+                  data-bs-target="#modalDetail" data-judul="GameKiri Open: Dota 2"
+                  data-gambar="assets/img/Dota 2 — Kartu turnamen.svg" data-game="Dota 2"
+                  data-format="5v5, Swiss Stage + Playoff (BO3)" data-hadiah="Rp 10.000.000"
+                  data-biaya="Rp 275.000 / tim" data-jadwal="30 Januari – 1 Februari 2027"
+                  data-deskripsi="Draft mode Captain's Mode. Pertandingan online, final disiarkan langsung di kanal komunitas.">
+                  Lihat Detail
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KOMUNITAS ===================== -->
+    <section id="komunitas" class="gz-section gz-section-alt">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <h2 class="gz-heading">
+              Kenapa Gabung
+              <span class="gz-brand2">Game<span class="yellow">K</span><span class="red">iri</span>?
+            </h2>
+            <p>
+              Kami adalah komunitas esports yang
+              mempertemukan pemain dari berbagai kampus
+              dan kota. Tidak hanya bertanding, kamu juga
+              bisa belajar, scrim bareng, dan membangun
+              jejaring.
+            </p>
+            <a href="#daftar" class="btn btn-gz-yellow">Gabung Komunitas</a>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-12 col-sm-6">
+                <div class="gz-feature h-100">
+                  <h3 class="h6">Scrim Mingguan</h3>
+                  <p class="mb-0">
+                    Latihan tanding antar tim setiap akhir
+                    pekan.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="gz-feature h-100">
+                  <h3 class="h6">
+                    Coaching &amp; Workshop
+                  </h3>
+                  <p class="mb-0">
+                    Sesi strategi bersama pemain dan
+                    caster berpengalaman.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="gz-feature h-100">
+                  <h3 class="h6">Peringkat Komunitas</h3>
+                  <p class="mb-0">
+                    Leaderboard musiman untuk tim dan
+                    pemain terbaik.
+                  </p>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="gz-feature h-100">
+                  <h3 class="h6">Fair Play</h3>
+                  <p class="mb-0">
+                    Anti-cheat dan wasit independen di
+                    setiap pertandingan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ALUR PENDAFTARAN ===================== -->
+    <section id="jadwal" class="gz-section">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <h2 class="gz-heading">Alur Pendaftaran</h2>
+            <ol class="gz-steps">
+              <li>
+                Pilih turnamen dari katalog dan baca
+                detailnya.
+              </li>
+              <li>
+                Isi formulir pendaftaran dengan data tim
+                yang valid.
+              </li>
+              <li>
+                Lakukan pembayaran dan unggah bukti ke
+                panitia.
+              </li>
+              <li>
+                Konfirmasi slot melalui email dan grup
+                Discord.
+              </li>
+              <li>
+                Ikuti technical meeting, lalu siap
+                bertanding!
+              </li>
+            </ol>
+          </div>
+          <div class="col-lg-6">
+            <div class="gz-info-box">
+              <h3 class="h5">Syarat Peserta</h3>
+              <ul class="mb-3">
+                <li>Berusia minimal 15 tahun.</li>
+                <li>
+                  Memiliki akun game aktif atas nama
+                  sendiri.
+                </li>
+                <li>
+                  Bersedia mengikuti seluruh aturan fair
+                  play.
+                </li>
+              </ul>
+              <p class="mb-0">
+                Butuh bantuan? Hubungi kami di
+                <a href="mailto:GemKanan@gameKiri.id">GemKanan@gameKiri.id</a>
+                atau kunjungi
+                <a href="#komunitas">halaman komunitas</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORM PENDAFTARAN ===================== -->
+    <section id="daftar" class="gz-section gz-section-form">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="gz-form-card">
+              <h2 class="gz-heading text-center">
+                Form Pendaftaran Turnamen
+              </h2>
+              <p class="text-center text-muted-gz mb-4">
+                Semua kolom bertanda * wajib diisi.
+              </p>
+
+              <div id="alertSukses" class="alert alert-success d-none" role="alert">
+                <strong>Berhasil!</strong> Pendaftaran
+                kamu sudah kami terima. Cek email untuk
+                konfirmasi.
+              </div>
+
+              <form id="formDaftar" action="#" method="post">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nama" class="form-label">Nama Lengkap *</label>
+                    <input type="text" class="form-control" id="nama" name="nama" placeholder="Nama kamu" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email *</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com"
+                      required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="tim" class="form-label">Nama Tim *</label>
+                    <input type="text" class="form-control" id="tim" name="tim" placeholder="Nama tim / squad"
+                      required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="turnamen" class="form-label">Pilih Turnamen *</label>
+                    <select class="form-select" id="turnamen" name="turnamen" required>
+                      <option value="" selected disabled>
+                        -- Pilih turnamen --
+                      </option>
+                      <option>
+                        GameKiri Cup: Mobile Legends
+                      </option>
+                      <option>
+                        GameKiri Arena: Valorant
+                      </option>
+                      <option>
+                        GameKiri Rush: Free Fire
+                      </option>
+                      <option>
+                        GameKiri Clash: PUBG Mobile
+                      </option>
+                      <option>
+                        GameKiri League: EA FC
+                      </option>
+                      <option>
+                        GameKiri Open: Dota 2
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <span class="form-label d-block">Status Peserta *</span>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="status" id="statusMhs" value="mahasiswa"
+                        required />
+                      <label class="form-check-label" for="statusMhs">Mahasiswa</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="status" id="statusUmum" value="umum" />
+                      <label class="form-check-label" for="statusUmum">Umum</label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="catatan" class="form-label">Catatan untuk Panitia</label>
+                    <textarea class="form-control" id="catatan" name="catatan" rows="3"
+                      placeholder="Anggota tim, ID game, atau pertanyaan lain..."></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="setuju" name="setuju" required />
+                      <label class="form-check-label" for="setuju">Saya setuju dengan aturan dan
+                        syarat turnamen *</label>
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-grid d-sm-flex gap-2 justify-content-sm-end">
+                    <button type="reset" class="btn btn-gz-outline-dark">
+                      Reset
+                    </button>
+                    <button type="submit" class="btn btn-gz-red px-4">
+                      Kirim Pendaftaran
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="gz-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <img src="assets/img/logo.png" alt="Logo GameKiri" width="60" height="60" />
+            <span class="gz-brand">Game<span class="yellow">K</span><span class="red">iri</span>
+          </div>
+          <p class="mb-0">
+            Komunitas esports dan pendaftaran turnamen
+            gaming. Main seru, bersaing sehat.
+          </p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="h6">Menu</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#katalog">Katalog</a></li>
+            <li><a href="#komunitas">Komunitas</a></li>
+            <li><a href="#daftar">Daftar</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2 class="h6">Kontak</h2>
+          <ul class="list-unstyled mb-0">
+            <li>
+              <a href="mailto:GemKanan@gameKiri.id">GemKanan@gameKiri.id</a>
+            </li>
+            <li>Instagram: @gameKiri.id</li>
+            <li>Discord: GameKiri Community</li>
+          </ul>
+        </div>
+      </div>
+      <hr />
+      <p class="text-center small mb-0">
+        &copy; 2026 GameKiri.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL DETAIL TURNAMEN ===================== -->
+  <div class="modal fade gz-modal" id="modalDetail" tabindex="-1" aria-labelledby="modalDetailLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalDetailLabel">
+            Detail Turnamen
+          </h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-5">
+              <img id="mdGambar" src="assets/img/hero.svg" class="img-fluid rounded" alt="Gambar turnamen" />
+            </div>
+            <div class="col-md-7">
+              <p id="mdDeskripsi"></p>
+              <ul class="list-unstyled gz-modal-list mb-0">
+                <li>
+                  <strong>Game:</strong>
+                  <span id="mdGame"></span>
+                </li>
+                <li>
+                  <strong>Format:</strong>
+                  <span id="mdFormat"></span>
+                </li>
+                <li>
+                  <strong>Hadiah:</strong>
+                  <span id="mdHadiah"></span>
+                </li>
+                <li>
+                  <strong>Biaya:</strong>
+                  <span id="mdBiaya"></span>
+                </li>
+                <li>
+                  <strong>Jadwal:</strong>
+                  <span id="mdJadwal"></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-gz-outline-dark" data-bs-dismiss="modal">
+            Tutup
+          </button>
+
+          <!-- <a
+              href="#daftar"
+              class="btn btn-gz-red"
+              onclick="bootstrap.Modal.getInstance(this.closest('.modal')).hide()"
+              >Daftar Turnamen Ini</a
+            > -->
+          <a href="#daftar" class="btn btn-gz-red"
+            onclick="event.preventDefault(); bootstrap.Modal.getInstance(this.closest('.modal')).hide(); setTimeout(() => document.getElementById('daftar').scrollIntoView({ behavior: 'smooth' }), 350);">Daftar
+            Turnamen Ini</a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL ATURAN ===================== -->
+  <div class="modal fade gz-modal" id="modalAturan" tabindex="-1" aria-labelledby="modalAturanLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalAturanLabel">
+            Aturan Umum Turnamen
+          </h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">
+          <ol class="mb-0">
+            <li>
+              Dilarang menggunakan cheat, bug, atau
+              software ilegal.
+            </li>
+            <li>
+              Peserta wajib hadir 15 menit sebelum
+              pertandingan dimulai.
+            </li>
+            <li>
+              Keputusan wasit dan panitia bersifat final.
+            </li>
+            <li>
+              Pelanggaran dapat berakibat diskualifikasi.
+            </li>
+          </ol>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-gz-red" data-bs-dismiss="modal">
+            Saya Mengerti
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
