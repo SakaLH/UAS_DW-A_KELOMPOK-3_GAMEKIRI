@@ -67,9 +67,9 @@ Wireframe memuat seluruh bagian yang ada di mockup, mulai dari navbar, hero, ban
 
 Wireframe modal aturan memuat judul "Aturan Umum Turnamen", empat aturan, dan tombol "Saya Mengerti". Wireframe modal detail memuat judul turnamen, placeholder gambar, deskripsi, dan rincian (game, format, hadiah, biaya, jadwal), serta tombol "Tutup" dan "Daftar Turnamen Ini".
 
-![alt text](<GameKiri — Wireframe desktop.png>)
-![alt text](<GameKiri — Wireframe modal detail.png>)
-![alt text](<GameKiri — Wireframe modal aturan.png>)
+![alt text](<assets/img/GameKiri — Wireframe desktop.png>)
+![alt text](<assets/img/GameKiri — Wireframe modal detail.png>)
+![alt text](<assets/img/GameKiri — Wireframe modal aturan.png>)
 
 ---
 
@@ -77,9 +77,9 @@ Wireframe modal aturan memuat judul "Aturan Umum Turnamen", empat aturan, dan to
 
 Mockup adalah versi visual lengkap dari wireframe. Warna, font, gambar, dan gaya komponen sudah diterapkan. Mockup menggunakan palet biru navy gelap sebagai warna dasar, merah dan kuning sebagai warna aksen, dan biru terang sebagai warna pendukung. Gaya ini sesuai dengan tema esports dan gaming. Font judul bergaya futuristik dan dipakai untuk heading serta tombol utama.
 
-![alt text](<GameKiri — Mockup desktop.png>)
-![alt text](<GameKiri — Mockup modal detail.png>)
-![alt text](<GameKiri — Mockup modal aturan.png>)
+![alt text](<assets/img/GameKiri — Mockup desktop.png>)
+![alt text](<assets/img/GameKiri — Mockup modal detail.png>)
+![alt text](<assets/img/GameKiri — Mockup modal aturan.png>)
 
 ---
 
